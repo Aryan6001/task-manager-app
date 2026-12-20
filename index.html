@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">STAY ORGANIZED</p>
+        <h1>Task Manager</h1>
+        <p class="subtitle">A simple space to plan your day.</p>
+      </div>
+      <div class="date" id="today"></div>
+    </header>
+
+    <section class="panel">
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" type="text" maxlength="120" placeholder="What needs to get done?" required>
+        <button type="submit" id="submit-button">Add task</button>
+      </form>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button class="filter active" data-filter="all" type="button">All</button>
+          <button class="filter" data-filter="active" type="button">Active</button>
+          <button class="filter" data-filter="completed" type="button">Completed</button>
+        </div>
+        <span id="task-count" class="task-count">0 tasks</span>
+      </div>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <p id="empty-state" class="empty-state">No tasks here yet. Add one to get started.</p>
+    </section>
+    <footer>Small steps make a big difference.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
